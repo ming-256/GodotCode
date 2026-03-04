@@ -1,3 +1,8 @@
+# Build output
+node_modules/
+dist/
+*.tsbuildinfo
+
 # Godot 4+ specific ignores
 .godot/
 .nomedia

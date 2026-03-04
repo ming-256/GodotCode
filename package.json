@@ -1,0 +1,25 @@
+{
+  "name": "godot-code",
+  "version": "0.1.0",
+  "description": "CLI toolkit for AI-Godot interaction: project indexing and validation",
+  "type": "module",
+  "bin": {
+    "godot-code": "dist/bin/godot-code.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/bin/godot-code.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

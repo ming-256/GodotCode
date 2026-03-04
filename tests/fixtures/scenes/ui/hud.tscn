@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://hud456"]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1_hud"]
+
+[node name="HUD" type="Control"]
+script = ExtResource("1_hud")
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+offset_right = 200.0
+offset_bottom = 20.0
+layout_mode = 2
+value = 100.0
+
+[node name="ScoreLabel" type="Label" parent="."]
+offset_top = 30.0
+offset_right = 200.0
+offset_bottom = 50.0
+layout_mode = 2
+text = "Score: 0"
